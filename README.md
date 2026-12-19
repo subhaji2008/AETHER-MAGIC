@@ -1,0 +1,2 @@
+# AETHER-MAGIC
+AETHER MAGIC power 
